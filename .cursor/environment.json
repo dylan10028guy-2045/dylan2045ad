@@ -1,0 +1,17 @@
+{
+  "name": "dylan2045ad",
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "npm run dev",
+      "description": "Express dev server (node --watch) on http://localhost:3000. API available at /api/hello."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web server",
+      "port": 3000
+    }
+  ]
+}
